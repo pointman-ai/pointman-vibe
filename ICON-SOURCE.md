@@ -14,3 +14,5 @@ https://raw.githubusercontent.com/mistralai/mistral-vibe/c96a6dbb34d34f8a868b3f6
   sha256: `028377f1b55f5bc38ab14438b062c5b4d973dcf995899765ec725a54432129ef`
 
 Fetched 2026-11-05. Visual approval is required before release.
+
+Placed on the shared extension tile (squircle, 512 px) on 2026-11-30, from the source above.
