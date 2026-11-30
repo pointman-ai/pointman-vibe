@@ -17,7 +17,7 @@ class ManifestContract(unittest.TestCase):
         ext = self.manifest["extension"]
         self.assertEqual(ext["id"], "vibe")
         self.assertEqual(ext["name"], "Mistral Vibe")
-        self.assertEqual(ext["version"], "0.2.0")
+        self.assertEqual(ext["version"], "0.2.1")
         self.assertEqual(ext["node"], ">=0.6,<1")
         self.assertEqual(ext["publisher"], "aurelio")
 
